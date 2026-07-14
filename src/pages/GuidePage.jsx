@@ -31,7 +31,7 @@ function GuidePage() {
 
       <Card>
         <h4 style={{ marginTop: 0, color: colors.text }}>폐기 방법</h4>
-        <ol style={{ paddingLeft: 20, margin: 0, color: colors.text }}>
+        <ol style={{ paddingLeft: 20, margin: 0, color: colors.text, textAlign: "left" }}>
           {guide.steps.map((step, i) => (
             <li key={i} style={{ marginBottom: 6 }}>{step}</li>
           ))}
@@ -40,7 +40,7 @@ function GuidePage() {
 
       <Card>
         <h4 style={{ marginTop: 0, color: colors.danger }}>⚠️ 주의사항</h4>
-        <ul style={{ paddingLeft: 20, margin: 0, color: colors.text }}>
+        <ul style={{ paddingLeft: 20, margin: 0, color: colors.text, textAlign: "left" }}>
           {guide.cautions.map((caution, i) => (
             <li key={i} style={{ marginBottom: 6 }}>{caution}</li>
           ))}
@@ -48,6 +48,7 @@ function GuidePage() {
       </Card>
 
       <div style={{ marginTop: spacing.md }}>
+        <Button onClick={() => navigate("/map")}>수거함 찾기</Button>
         <Button variant="outline" onClick={() => navigate("/")}>처음으로</Button>
       </div>
     </div>
